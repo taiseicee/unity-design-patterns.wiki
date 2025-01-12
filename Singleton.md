@@ -1,13 +1,12 @@
-# Singleton
-## Description
+# Description
 A class that has a single unique instance that is accessible to clients through a global access point.
-## Pros
+# Pros
 - Saves resources since there is only one instance
 - Saves resources as the instance only gets created when needed
-## Cons
+# Cons
 - Increases coupling between classes
 - Unit testing becomes difficult when everything depends on the singleton
-## Neutral
+# Neutral
 - Global access
     - Easy to access data
     - Hard to debug (ie. what client is modifying data)
