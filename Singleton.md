@@ -1,7 +1,7 @@
 # Description
 A class that has a single unique instance that is accessible to clients through a global access point.
 
-[https://docs.google.com/document/d/1MzH_frPzWwn7WtJKMRB2FQ0XVdAlJ-bkTbbK1WKLi3Q/edit?tab=t.0](Annotated Code)
+[Annotated Code](https://docs.google.com/document/d/1MzH_frPzWwn7WtJKMRB2FQ0XVdAlJ-bkTbbK1WKLi3Q/edit?tab=t.0)
 
 # Pros
 - Saves resources since there is only one instance
