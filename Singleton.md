@@ -13,3 +13,6 @@ A class that has a single unique instance that is accessible to clients through 
 - Global state has issues with concurrency
     - Used by any thread hence synchronization errors, deadlocks, and race conditions
     - Easy to set up concurrency
+# Questions
+1. Are SO Singletons innately thread locked (creation-wise) since it instantiates from the scriptable object?
+2. Are generic singletons thread locked in terms of read/write?
