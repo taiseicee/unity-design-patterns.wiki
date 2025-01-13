@@ -6,8 +6,8 @@ A pattern used when...
 - You want to specify the kind of objects you're creating by defining a prototypical instance and copying it
 
 Note that a...
-- deep clone is when references to fields are cloned
-- shallow clone is when new references are created
+- shallow clone is when references to fields are cloned
+- deep clone is when new references are created for fields
 If using the former, then a change to one of the objects will result in a change to the others.
 
 # Pros
