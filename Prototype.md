@@ -1,7 +1,5 @@
 # Description
-A spawn point for varied enemies.
-
-A pattern used when...
+A spawn point for varied enemies. A pattern used when...
 - A system that needs to be independent on how an object is created, composed, and represented.
 - The objects you're creating need to be specified at runtime
 - You want to avoid parallel class hierarchies of factories and objects
