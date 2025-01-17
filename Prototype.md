@@ -1,5 +1,5 @@
 # Description
-A spawn point for varied enemies
+A spawn point for varied enemies.
 
 A pattern used when...
 - A system that needs to be independent on how an object is created, composed, and represented.
