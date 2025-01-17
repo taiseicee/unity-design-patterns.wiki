@@ -2,6 +2,7 @@
 Creating objects that are uniquely suited to a given situation or use case. 
 - Singleton
 - Prototype
+- Factory
 
 # C# Coding Style
 A standard I am attempting to follow (biased towards unity's).
