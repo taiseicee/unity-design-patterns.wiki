@@ -1,9 +1,14 @@
 # Description
+Central access point for creating items.
 The factory pattern is useful for when
 * Your class can't specify the objects upon creation
 * Your class needs its subclasses to determine the object to create
 * You need a common method for instantiation
 
 # Pros
+* No more overhead; objects are returned through the factory class
+* Object classes are no longer bound to the client
 
 # Cons
+* Hard to scale with more products
+* Factory method is not the abstract factory method
