@@ -14,8 +14,12 @@ The factory pattern is useful for when
 * Factory method is not the abstract factory method
 
 # Structure Variations
-* Abstract/Concrete parallel factory
-* Concrete-only factory
-* Parameterized factory
+## Abstract/Concrete parallel factory
+Allows you to customize each item. Doesn't scale well. Examples: Level Difficulty, Item Ranks.
 
+## Concrete-only factory
+Better for scaling. Can create child factories for more specific variations.
+
+## Parameterized factory
+Best for scaling. 
 
