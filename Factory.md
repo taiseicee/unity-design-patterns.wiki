@@ -12,3 +12,10 @@ The factory pattern is useful for when
 # Cons
 * Hard to scale with more products
 * Factory method is not the abstract factory method
+
+# Structure Variations
+* Abstract/Concrete parallel factory
+* Concrete-only factory
+* Parameterized factory
+
+
