@@ -26,5 +26,5 @@ Best for scaling.
 # Questions
 - If the prototype pattern exists, why use the factory pattern?
 
-The factory pattern has centralized object creation logic which reduces coupling between clients and concrete implementations. Additionally, the initialization logic is used which might be better than the copy logic especially if each object differs greatly.
+The factory pattern has centralized object creation logic which reduces coupling between clients and concrete implementations. This quality allows it to easily be updated and extended as the project evolves. Additionally, the initialization logic is used which might be better than the copy logic especially if each object differs greatly.
 
