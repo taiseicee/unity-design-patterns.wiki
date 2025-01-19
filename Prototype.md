@@ -24,7 +24,7 @@ If using the former, then a change to one of the objects will result in a change
 # Questions
 - If the factory pattern exists, why use the prototype pattern?
 
-The prototype pattern is less resource intensive when it comes to generating objects because it skips the need for setup. Additionally, it is better in the case where each object varies only slightly or has no variation at all.
+The prototype pattern is less resource intensive when it comes to generating objects because it skips the need for setup. Additionally, the prototype pattern is better in the case where each object varies only slightly or has no variation at all.
 
 - If the factory pattern exists, what is the point of the Prototype pattern with a deep copy?
 
