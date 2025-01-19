@@ -20,3 +20,9 @@ If using the former, then a change to one of the objects will result in a change
 - The internal structure of the prototypical object may not support cloning
 - Destroying prototypical objects before cloning will not increase memory efficiency
     - this workflow is common with object pooling and can result in race conditions
+
+# Questions
+- If the factory pattern exists, why use the prototype pattern?
+The prototype pattern is less resource intensive when it comes to generating objects because it skips the need for setup.
+- If the factory pattern exists, what is the point of the Prototype pattern with a deep copy?
+The prototype pattern can eliminate the need to manually re-initialize deeply nested structures by doing a copy instead. Meaning it will be faster than recreating objects if the original object has undergone significant computation to reach its state.
