@@ -23,3 +23,7 @@ Better for scaling. Can create child factories for more specific variations.
 ## Parameterized factory
 Best for scaling. 
 
+# Questions
+- If the prototype pattern exists, why use the factory pattern?
+The factory pattern has centralized object creation logic which reduces coupling between clients and concrete implementations. Additionally, the initialization logic is used which might be better than the copy logic. 
+
