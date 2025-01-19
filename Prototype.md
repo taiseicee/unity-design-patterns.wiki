@@ -21,6 +21,13 @@ If using the former, then a change to one of the objects will result in a change
 - Destroying prototypical objects before cloning will not increase memory efficiency
     - this workflow is common with object pooling and can result in race conditions
 
+# Structure Variations
+## Prefab Cloner
+Default cloner for unity.
+
+## Generic Cloner
+Is better at scaling.
+
 # Questions
 - If the factory pattern exists, why use the prototype pattern?
 
